@@ -1,0 +1,564 @@
+
+====================================================================================================
+Q1. Final table of every season (from fact_match only) + champions
+====================================================================================================
+league_shortcut  season_start_year  position                team_name  played  points  goals_for  goals_against  goal_diff
+            bl1               2010         1        Borussia Dortmund      34      75         67             22         45
+            bl1               2010         2      Bayer 04 Leverkusen      34      68         64             44         20
+            bl1               2010         3        FC Bayern München      34      65         81             40         41
+            bl1               2010         4              Hannover 96      34      60         49             45          4
+            bl1               2010         5          1. FSV Mainz 05      34      58         52             39         13
+            bl1               2010         6           1. FC Nürnberg      34      47         47             45          2
+            bl1               2010         7     1. FC Kaiserslautern      34      46         48             51         -3
+            bl1               2010         8             Hamburger SV      34      45         46             52         -6
+            bl1               2010         9              SC Freiburg      34      44         41             50         -9
+            bl1               2010        10               1. FC Köln      34      44         47             62        -15
+            bl1               2010        11           TSG Hoffenheim      34      43         50             50          0
+            bl1               2010        12            VfB Stuttgart      34      42         60             59          1
+            bl1               2010        13         SV Werder Bremen      34      41         47             61        -14
+            bl1               2010        14            FC Schalke 04      34      40         38             44         -6
+            bl1               2010        15            VfL Wolfsburg      34      38         43             48         -5
+            bl1               2010        16 Borussia Mönchengladbach      34      36         48             65        -17
+            bl1               2010        17      Eintracht Frankfurt      34      34         31             49        -18
+            bl1               2010        18             FC St. Pauli      34      29         35             68        -33
+            bl1               2011         1        Borussia Dortmund      34      81         80             25         55
+            bl1               2011         2        FC Bayern München      34      73         77             22         55
+            bl1               2011         3            FC Schalke 04      34      64         74             44         30
+            bl1               2011         4 Borussia Mönchengladbach      34      60         49             24         25
+            bl1               2011         5      Bayer 04 Leverkusen      34      54         52             44          8
+            bl1               2011         6            VfB Stuttgart      34      53         63             46         17
+            bl1               2011         7              Hannover 96      34      48         41             45         -4
+            bl1               2011         8            VfL Wolfsburg      34      44         47             60        -13
+            bl1               2011         9         SV Werder Bremen      34      42         49             58         -9
+            bl1               2011        10           1. FC Nürnberg      34      42         38             49        -11
+            bl1               2011        11      TSG 1899 Hoffenheim      34      41         41             47         -6
+            bl1               2011        12              SC Freiburg      34      40         45             61        -16
+... 576 rows in total, first 30 shown
+
+====================================================================================================
+Q1. Final table of every season (from fact_match only) + champions
+====================================================================================================
+league_shortcut  season_start_year              champion  points  goal_diff
+            bl1               2010     Borussia Dortmund      75         45
+            bl1               2011     Borussia Dortmund      81         55
+            bl1               2012     FC Bayern München      91         80
+            bl1               2013     FC Bayern München      90         71
+            bl1               2014     FC Bayern München      79         62
+            bl1               2015     FC Bayern München      88         63
+            bl1               2016     FC Bayern München      82         67
+            bl1               2017     FC Bayern München      84         64
+            bl1               2018     FC Bayern München      78         56
+            bl1               2019     FC Bayern München      82         68
+            bl1               2020     FC Bayern München      78         55
+            bl1               2021     FC Bayern München      77         60
+            bl1               2022     FC Bayern München      71         54
+            bl1               2023   Bayer 04 Leverkusen      90         65
+            bl1               2024     FC Bayern München      82         67
+            bl1               2025     FC Bayern München      89         86
+            bl2               2010            Hertha BSC      74         41
+            bl2               2011  SpVgg Greuther Fürth      70         46
+            bl2               2012            Hertha BSC      76         37
+            bl2               2013            1. FC Köln      68         33
+            bl2               2014      FC Ingolstadt 04      64         22
+            bl2               2015           SC Freiburg      72         36
+            bl2               2016         VfB Stuttgart      69         26
+            bl2               2017    Fortuna Düsseldorf      63         13
+            bl2               2018            1. FC Köln      63         37
+            bl2               2019 DSC Arminia Bielefeld      68         35
+            bl2               2020            VfL Bochum      67         27
+            bl2               2021         FC Schalke 04      65         28
+            bl2               2022 1. FC Heidenheim 1846      67         31
+            bl2               2023          FC St. Pauli      69         26
+... 32 rows in total, first 30 shown
+
+====================================================================================================
+Q2. Home win / draw / away win % per season; lowest home win rate
+====================================================================================================
+league_shortcut  season_start_year  matches  home_win_pct  draw_pct  away_win_pct
+            bl1               2010      306          46.1      20.6          33.3
+            bl1               2011      306          45.4      25.8          28.8
+            bl1               2012      306          42.5      25.5          32.0
+            bl1               2013      306          47.4      20.9          31.7
+            bl1               2014      306          47.4      26.8          25.8
+            bl1               2015      306          44.1      23.2          32.7
+            bl1               2016      306          49.0      24.2          26.8
+            bl1               2017      306          45.4      27.1          27.5
+            bl1               2018      306          45.1      23.9          31.0
+            bl1               2019      306          40.2      22.2          37.6
+            bl1               2020      306          42.2      26.5          31.4
+            bl1               2021      306          46.7      23.9          29.4
+            bl1               2022      306          47.4      24.5          28.1
+            bl1               2023      306          43.8      26.5          29.7
+            bl1               2024      306          38.6      25.2          36.3
+            bl1               2025      306          43.8      24.5          31.7
+            bl2               2010      306          49.0      22.5          28.4
+            bl2               2011      306          45.8      29.7          24.5
+            bl2               2012      306          42.2      29.4          28.4
+            bl2               2013      306          41.2      28.8          30.1
+            bl2               2014      306          41.5      31.7          26.8
+            bl2               2015      306          41.5      28.1          30.4
+            bl2               2016      306          44.8      28.8          26.5
+            bl2               2017      306          41.5      29.1          29.4
+            bl2               2018      306          41.8      28.8          29.4
+            bl2               2019      306          41.8      32.0          26.1
+            bl2               2020      306          45.1      23.5          31.4
+            bl2               2021      306          38.9      28.1          33.0
+            bl2               2022      306          46.4      23.9          29.7
+            bl2               2023      306          45.8      23.2          31.0
+... 32 rows in total, first 30 shown
+
+====================================================================================================
+Q2. Home win / draw / away win % per season; lowest home win rate
+====================================================================================================
+league_shortcut  season_start_year  home_win_pct
+            bl1               2024          38.6
+            bl2               2021          38.9
+
+====================================================================================================
+Q3. Home win rate: 2020/21 (attendance 0 or NULL) vs the seasons before and after
+====================================================================================================
+                      period  matches  home_win_pct  avg_home_goal_margin
+            2019/20 (before)      306          40.2                  0.11
+2020/21 attendance 0 or NULL      295          41.0                  0.27
+             2021/22 (after)      306          46.7                  0.41
+
+====================================================================================================
+Q4a. Goals per match per season
+====================================================================================================
+league_shortcut  season_start_year  goals_per_match
+            bl1               2010             2.92
+            bl1               2011             2.86
+            bl1               2012             2.93
+            bl1               2013             3.16
+            bl1               2014             2.75
+            bl1               2015             2.83
+            bl1               2016             2.87
+            bl1               2017             2.79
+            bl1               2018             3.18
+            bl1               2019             3.21
+            bl1               2020             3.03
+            bl1               2021             3.12
+            bl1               2022             3.17
+            bl1               2023             3.22
+            bl1               2024             3.13
+            bl1               2025             3.24
+            bl2               2010             2.73
+            bl2               2011             2.79
+            bl2               2012             2.58
+            bl2               2013             2.57
+            bl2               2014             2.49
+            bl2               2015             2.64
+            bl2               2016             2.49
+            bl2               2017             2.75
+            bl2               2018             2.95
+            bl2               2019             2.88
+            bl2               2020             2.96
+            bl2               2021             2.92
+            bl2               2022             2.94
+            bl2               2023             3.09
+... 32 rows in total, first 30 shown
+
+====================================================================================================
+Q4b. Goals by 15-minute bucket
+====================================================================================================
+minute_bucket  goals
+        01-15   3181
+        16-30   3574
+        31-45   3960
+        46-60   4179
+        61-75   4126
+        76-90   4833
+          90+    731
+      unknown   3304
+
+====================================================================================================
+Q5. Halftime leader: probability of winning, and the matches that turned
+====================================================================================================
+ halftime_leader_matches  leader_won  p_win_when_leading_pct  team_behind_at_ht_won
+                    5744        4233                    73.7                    464
+
+====================================================================================================
+Q5. Halftime leader: probability of winning, and the matches that turned
+====================================================================================================
+ season_start_year  matchday                     home                     away halftime fulltime
+              2010         1               1. FC Köln     1. FC Kaiserslautern      1-0      1-3
+              2010         2            VfL Wolfsburg          1. FSV Mainz 05      3-1      3-4
+              2010         2      Eintracht Frankfurt             Hamburger SV      1-0      1-3
+              2010         3             MSV Duisburg         TSV 1860 München      0-1      2-1
+              2010         3              SC Freiburg            VfB Stuttgart      0-1      2-1
+              2010         3          1. FSV Mainz 05     1. FC Kaiserslautern      0-1      2-1
+              2010         4       Fortuna Düsseldorf         TSV 1860 München      1-0      1-2
+              2010         5           TSG Hoffenheim        FC Bayern München      1-0      1-2
+              2010         5 Borussia Mönchengladbach             FC St. Pauli      1-0      1-2
+              2010         7             Hamburger SV     1. FC Kaiserslautern      0-1      2-1
+              2010         7            FSV Frankfurt          Energie Cottbus      0-1      3-2
+              2010         8            VfL Wolfsburg      Bayer 04 Leverkusen      1-0      2-3
+              2010         8           TSG Hoffenheim Borussia Mönchengladbach      0-1      3-2
+              2010         9              FC Augsburg       1. FC Union Berlin      0-1      2-1
+              2010        10          Energie Cottbus               VfL Bochum      0-1      2-1
+              2010        11         FC Ingolstadt 04          Energie Cottbus      1-0      1-2
+              2010        13              SC Freiburg        Borussia Dortmund      1-0      1-2
+              2010        15 Borussia Mönchengladbach              Hannover 96      1-0      1-2
+              2010        16               VfL Bochum            VfL Osnabrück      0-1      2-1
+              2010        17            VfL Osnabrück         FC Ingolstadt 04      0-1      2-1
+              2010        17       1. FC Union Berlin            Karlsruher SC      0-1      3-1
+              2010        21               1. FC Köln        FC Bayern München      0-2      3-2
+              2010        21 Borussia Mönchengladbach            VfB Stuttgart      2-0      2-3
+              2010        22            Karlsruher SC               Hertha BSC      1-0      2-6
+              2010        25             Hamburger SV          1. FSV Mainz 05      1-0      2-4
+              2010        25              FC Augsburg       Fortuna Düsseldorf      1-2      5-2
+              2010        29              SC Freiburg           TSG Hoffenheim      1-2      3-2
+              2010        29            VfB Stuttgart     1. FC Kaiserslautern      2-1      2-4
+              2010        30            FSV Frankfurt         TSV 1860 München      0-1      2-1
+              2010        31             FC St. Pauli         SV Werder Bremen      1-0      1-3
+... 464 rows in total, first 30 shown
+
+====================================================================================================
+Q6. Biggest comebacks: winner trailed by 2+ goals at some point
+====================================================================================================
+ season_start_year  matchday                     home                     away final_score  max_deficit
+              2010        20            VfL Wolfsburg        Borussia Dortmund         0-3            3
+              2010         2            VfL Wolfsburg          1. FSV Mainz 05         3-4            3
+              2017        24          Jahn Regensburg       Fortuna Düsseldorf         4-3            3
+              2017        15               1. FC Köln              SC Freiburg         3-4            3
+              2023        10       Fortuna Düsseldorf     1. FC Kaiserslautern         4-3            3
+              2024         6            FC Schalke 04          SV Darmstadt 98         3-5            3
+              2024         5           TSG Hoffenheim         SV Werder Bremen         3-4            3
+              2025        31          1. FSV Mainz 05        FC Bayern München         3-4            3
+              2010         8            VfL Wolfsburg      Bayer 04 Leverkusen         2-3            2
+              2010        21               1. FC Köln        FC Bayern München         3-2            2
+              2010        21 Borussia Mönchengladbach            VfB Stuttgart         2-3            2
+              2011        12         SV Werder Bremen               1. FC Köln         3-2            2
+              2011         1     SpVgg Greuther Fürth      Eintracht Frankfurt         2-3            2
+              2011         7             FC St. Pauli         TSV 1860 München         4-2            2
+              2011         3          1. FSV Mainz 05            FC Schalke 04         2-4            2
+              2011        34            VfB Stuttgart            VfL Wolfsburg         3-2            2
+              2011        10         FC Ingolstadt 04               VfL Bochum         3-5            2
+              2012        34 Borussia Mönchengladbach        FC Bayern München         3-4            2
+              2012        28           Dynamo Dresden             FC St. Pauli         3-2            2
+              2012        19             MSV Duisburg          Jahn Regensburg         4-2            2
+              2012        11             FC St. Pauli           Dynamo Dresden         3-2            2
+              2012        10          Jahn Regensburg               1. FC Köln         2-3            2
+              2012         9              Hannover 96 Borussia Mönchengladbach         2-3            2
+              2012        11            VfB Stuttgart              Hannover 96         2-4            2
+              2013        25      TSG 1899 Hoffenheim          1. FSV Mainz 05         2-4            2
+              2013        28            VfB Stuttgart        Borussia Dortmund         2-3            2
+              2013         6       1. FC Union Berlin             FC St. Pauli         3-2            2
+              2013         6               VfL Bochum          SC Paderborn 07         4-2            2
+              2014         1     1. FC Kaiserslautern         TSV 1860 München         3-2            2
+              2015        12            FSV Frankfurt               VfL Bochum         3-2            2
+... 103 rows in total, first 30 shown
+
+====================================================================================================
+Q7. Late drama: goals after minute 85 that changed the match result
+====================================================================================================
+ season_start_year  matchday                     home                     away  minute before_goal after_goal
+              2010         1        FC Bayern München            VfL Wolfsburg      91         1-1        2-1
+              2010         1          SC Paderborn 07           Erzgebirge Aue      90         0-0        0-1
+              2010         1              SC Freiburg             FC St. Pauli      89         1-1        1-2
+              2010         2             FC St. Pauli           TSG Hoffenheim      87         0-0        0-1
+              2010         3              Hannover 96      Bayer 04 Leverkusen      90         2-1        2-2
+              2010         4      Eintracht Frankfurt              SC Freiburg      89         0-0        0-1
+              2010         4             FC St. Pauli             Hamburger SV      88         1-0        1-1
+              2010         5           TSG Hoffenheim        FC Bayern München      90         1-1        1-2
+              2010         5      Bayer 04 Leverkusen      Eintracht Frankfurt      90         1-1        2-1
+              2010         5              SC Freiburg            FC Schalke 04      87         1-1        1-2
+              2010         5           1. FC Nürnberg            VfB Stuttgart      90         1-1        2-1
+              2010         6    DSC Arminia Bielefeld           Erzgebirge Aue      87         0-0        0-1
+              2010         6            FC Schalke 04 Borussia Mönchengladbach      87         1-2        2-2
+              2010         8               1. FC Köln        Borussia Dortmund      90         1-1        1-2
+              2010         8            FSV Frankfurt               Hertha BSC      88         0-0        0-1
+              2010         8          1. FSV Mainz 05             Hamburger SV      89         0-0        0-1
+              2010         9        Borussia Dortmund           TSG Hoffenheim      90         0-1        1-1
+              2010        10       Fortuna Düsseldorf             MSV Duisburg      88         0-0        0-1
+              2010        12         Alemannia Aachen             MSV Duisburg      86         1-2        2-2
+              2010        12           TSG Hoffenheim              SC Freiburg      90         0-0        0-1
+              2010        13 Borussia Mönchengladbach          1. FSV Mainz 05      89         2-2        2-3
+              2010        13              Hannover 96             Hamburger SV      89         2-2        3-2
+              2010        14           TSG Hoffenheim      Bayer 04 Leverkusen      90         1-2        2-2
+              2010        16           TSG Hoffenheim           1. FC Nürnberg      87         1-0        1-1
+              2010        17      Eintracht Frankfurt        Borussia Dortmund      87         0-0        1-0
+              2010        17            VfL Wolfsburg           TSG Hoffenheim      90         1-2        2-2
+              2010        18         SV Werder Bremen           TSG Hoffenheim      87         1-0        1-1
+              2010        18            VfL Wolfsburg        FC Bayern München      86         0-1        1-1
+              2010        18         SV Werder Bremen           TSG Hoffenheim      92         1-1        2-1
+              2010        19         FC Ingolstadt 04             MSV Duisburg      86         1-0        1-1
+... 1149 rows in total, first 30 shown
+
+====================================================================================================
+Q8. Top 10 scorers per season (own goals excluded) + penalty share
+====================================================================================================
+league_shortcut  season_start_year  rank        scorer_name  goals  penalties  penalty_share_pct
+            bl1               2010     1              Gomez     26          0                0.0
+            bl1               2010     2              Cissé     15          1                6.7
+            bl1               2010     3              Gekas     15          3               20.0
+            bl1               2010     4          Novakovic     15          0                0.0
+            bl1               2010     5           Schürrle     14          0                0.0
+            bl1               2010     6              Lakic     13          0                0.0
+            bl1               2010     7           Podolski     13          1                7.7
+            bl1               2010     8               Raul     12          0                0.0
+            bl1               2010     9            Barrios     11          0                0.0
+            bl1               2010    10           Ya Konan     11          1                9.1
+            bl1               2011     1          Huntelaar     29          4               13.8
+            bl1               2011     2              Gomez     26          3               11.5
+            bl1               2011     3 Robert Lewandowski     22          0                0.0
+            bl1               2011     4            Pizarro     18          1                5.6
+            bl1               2011     5           Podolski     17          1                5.9
+            bl1               2011     6           Kießling     16          0                0.0
+            bl1               2011     7             Harnik     15          0                0.0
+            bl1               2011     8               Raul     13          0                0.0
+            bl1               2011     9               Reus     13          0                0.0
+            bl1               2011    10             Helmes     12          1                8.3
+            bl1               2012     1           Kießling     25          3               12.0
+            bl1               2012     2 Robert Lewandowski     24          1                4.2
+            bl1               2012     3              Meier     16          3               18.8
+            bl1               2012     4           Ibisevic     15          5               33.3
+            bl1               2012     5          Mandzukic     15          0                0.0
+            bl1               2012     6               Reus     14          0                0.0
+            bl1               2012     7             Szalai     13          1                7.7
+            bl1               2012     8              Diouf     12          0                0.0
+            bl1               2012     9            Rudnevs     12          0                0.0
+            bl1               2012    10                Son     12          0                0.0
+... 320 rows in total, first 30 shown
+
+====================================================================================================
+Q9. Average attendance per stadium; attendance vs home points
+====================================================================================================
+                 stadium            city  matches  avg_attendance
+        Westfalenstadion                        1         80645.0
+       Signal-Iduna Park        Dortmund        1         80100.0
+       Signal-Iduna-Park                        1         80000.0
+       Signal Iduna Park        Dortmund       46         79828.0
+       Signal-Iduna-Park        Dortmund       36         75760.0
+   Rhein-Energie-Stadion            Köln       15         73353.0
+            Alianz-Arena         München        2         71000.0
+           Allianz Arena                        1         71000.0
+           Allianz-Arena                        1         71000.0
+       Arena Auf Schalke   Gelsenkirchen        1         61673.0
+           Veltins Arena   Geldenkirchen        1         61433.0
+           Veltins-Arena                        2         61337.0
+           Veltins-Arena   Gelsenkirchen       57         61067.0
+           Veltins Arena         Schalke        1         60000.0
+           Veltins Arena   Gelsenkirchen       14         58375.0
+           Allianz-Arena         München       21         55686.0
+     HSH Nordbank Arena          Hamburg        3         54744.0
+            Imtech-Arena         Hamburg       10         54741.0
+           Allianz Arena         München       92         54722.0
+            Imtech-Arena                        3         53333.0
+            Imtech-Arena           Stadt        1         53121.0
+     Mercedes-Benz Arena       Stuttgart       38         52922.0
+            Imtech Arena        Hamburg        28         52301.0
+       Merkur Spielarena      Düsseldorf        1         52000.0
+   Olympiastadion Berlin          Berlin        1         51953.0
+Stadion im Borussia-Park Mönchengladbach       19         51705.0
+     Mercedes-Benz-Arena       Stuttgart       14         51591.0
+Stadion im Borussia-Park        Gladbach        2         50205.0
+        Stadion Nürnberg                        1         50000.0
+Stadion im Borussia-Park           Stadt        2         50000.0
+... 211 rows in total, first 30 shown
+
+====================================================================================================
+Q9. Average attendance per stadium; attendance vs home points
+====================================================================================================
+ matches  corr_raw  corr_relative_to_stadium
+    2546     0.098                    -0.001
+
+====================================================================================================
+Q10. Matchday with the most goals in history
+====================================================================================================
+league_shortcut  season_start_year  matchday  total_goals  matches
+            bl2               2020        32           46        9
+
+====================================================================================================
+Q11. Every team-season where computed points differ from the official table
+====================================================================================================
+league_shortcut  season_start_year             team_name  official_points  computed_points  points_diff                                                                                                                                                                                                                documented_reason
+            bl2               2010    1. FC Union Berlin                0               42           42 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010      Alemannia Aachen                0               48           48 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010 DSC Arminia Bielefeld                0               20           20 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010       Energie Cottbus                0               55           55 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010        Erzgebirge Aue                0               56           56 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010           FC Augsburg                0               65           65 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010      FC Ingolstadt 04                0               37           37 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010    Fortuna Düsseldorf                0               53           53 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010         FSV Frankfurt                0               38           38 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010            Hertha BSC                0               74           74 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010         Karlsruher SC                0               33           33 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010          MSV Duisburg                0               52           52 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010  Rot-Weiss Oberhausen                0               28           28 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010       SC Paderborn 07                0               39           39 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010  SpVgg Greuther Fürth                0               61           61 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010      TSV 1860 München                0               52           52 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010            VfL Bochum                0               65           65 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+            bl2               2010         VfL Osnabrück                0               31           31 API getbltable returned an all-zero table (points, goals, matches = 0) for this league-season, so there is no usable official table. Computed points are rebuilt from fact_match, which has 306 finished matches for the season.
+
+====================================================================================================
+Q12. Goal rows per match vs full-time total
+====================================================================================================
+ finished_matches  mismatching  pct_mismatching
+             9792          282             2.88
+
+====================================================================================================
+Q12. Goal rows per match vs full-time total
+====================================================================================================
+league_shortcut  season_start_year  mismatching  no_goal_rows_at_all  matches
+            bl1               2010           26                   18      306
+            bl1               2011            0                    0      306
+            bl1               2012            0                    0      306
+            bl1               2013            1                    0      306
+            bl1               2014            1                    0      306
+            bl1               2015            1                    0      306
+            bl1               2016            1                    0      306
+            bl1               2017            0                    0      306
+            bl1               2018            0                    0      306
+            bl1               2019            1                    0      306
+            bl1               2020            1                    0      306
+            bl1               2021            0                    0      306
+            bl1               2022            1                    0      306
+            bl1               2023            4                    0      306
+            bl1               2024            0                    0      306
+            bl1               2025            1                    0      306
+            bl2               2010          108                   96      306
+            bl2               2011          107                   34      306
+            bl2               2012            0                    0      306
+            bl2               2013            3                    0      306
+            bl2               2014            2                    0      306
+            bl2               2015            1                    0      306
+            bl2               2016            4                    3      306
+            bl2               2017            0                    0      306
+            bl2               2018            8                    0      306
+            bl2               2019            3                    0      306
+            bl2               2020            0                    0      306
+            bl2               2021            0                    0      306
+            bl2               2022            2                    0      306
+            bl2               2023            2                    1      306
+... 32 rows in total, first 30 shown
+
+====================================================================================================
+Q13. Longest unbeaten streak per team across seasons (gaps and islands)
+====================================================================================================
+               team_name  unbeaten_matches streak_start streak_end
+       FC Bayern München                53   2012-11-03 2014-03-29
+     Bayer 04 Leverkusen                35   2023-08-19 2024-08-24
+       Borussia Dortmund                31   2011-09-24 2012-09-15
+            FC St. Pauli                25   2023-04-29 2024-02-03
+      Fortuna Düsseldorf                25   2011-04-02 2011-12-10
+              Hertha BSC                21   2012-08-24 2013-02-26
+         SV Darmstadt 98                21   2022-07-22 2023-02-26
+      1. FC Union Berlin                19   2018-05-06 2018-12-15
+              RB Leipzig                19   2024-03-02 2024-10-26
+          1. FC Nürnberg                18   2015-10-17 2016-04-03
+   DSC Arminia Bielefeld                18   2020-01-28 2020-09-26
+        FC Ingolstadt 04                17   2014-04-20 2014-11-09
+             Hannover 96                17   2017-03-11 2017-09-24
+          TSG Hoffenheim                17   2016-08-28 2017-01-21
+    1. FC Kaiserslautern                16   2012-08-06 2012-11-27
+         SC Paderborn 07                16   2011-08-21 2012-02-03
+              1. FC Köln                15   2012-11-09 2013-03-31
+  Eintracht Braunschweig                15   2012-05-06 2012-11-17
+     Eintracht Frankfurt                15   2011-07-16 2011-11-20
+              VfL Bochum                15   2010-11-26 2011-04-04
+    SpVgg Greuther Fürth                14   2012-02-12 2012-05-06
+Borussia Mönchengladbach                13   2015-02-14 2015-05-16
+           FC Schalke 04                12   2026-02-07 2026-05-03
+            Hamburger SV                12   2021-08-22 2021-11-28
+           Karlsruher SC                12   2013-10-20 2014-02-22
+             SC Freiburg                12   2016-02-21 2016-05-08
+        SV Werder Bremen                12   2019-01-19 2019-04-13
+         1. FSV Mainz 05                11   2024-03-16 2024-08-31
+             FC Augsburg                11   2010-10-22 2011-01-21
+           VfB Stuttgart                11   2024-01-27 2024-04-13
+... 55 rows in total, first 30 shown
+
+====================================================================================================
+Q14. Rolling form: points in the last 5 matches per team
+====================================================================================================
+ team_id  match_id               kickoff_utc  points  points_last5  matches_in_window
+       6      9999 2010-08-22 15:30:00+00:00       3             3                  1
+       6     10009 2010-08-29 13:30:00+00:00       0             3                  2
+       6     10024 2010-09-11 13:30:00+00:00       1             4                  3
+       6     10028 2010-09-19 15:30:00+00:00       1             5                  4
+       6     10034 2010-09-22 18:00:00+00:00       3             8                  5
+       6     10046 2010-09-25 13:30:00+00:00       3             8                  5
+       6     10052 2010-10-03 15:30:00+00:00       1             9                  5
+       6     10064 2010-10-16 16:30:00+00:00       3            11                  5
+       6     10070 2010-10-24 15:30:00+00:00       0            10                  5
+       6     10080 2010-10-30 16:30:00+00:00       3            10                  5
+       6     10089 2010-11-07 16:30:00+00:00       3            10                  5
+       6     10105 2010-11-13 14:30:00+00:00       3            12                  5
+       6     10107 2010-11-20 17:30:00+00:00       1            10                  5
+       6     10120 2010-11-27 14:30:00+00:00       1            11                  5
+       6     10125 2010-12-05 14:30:00+00:00       3            11                  5
+       6     10135 2010-12-11 14:30:00+00:00       3            11                  5
+       6     10144 2010-12-19 14:30:00+00:00       1             9                  5
+       6     10153 2011-01-14 19:30:00+00:00       0             8                  5
+       6     10165 2011-01-23 14:30:00+00:00       3            10                  5
+       6     10171 2011-01-28 19:30:00+00:00       3            10                  5
+       6     10186 2011-02-05 14:30:00+00:00       0             7                  5
+       6     10192 2011-02-12 14:30:00+00:00       3             9                  5
+       6     10196 2011-02-20 14:30:00+00:00       3            12                  5
+       6     10207 2011-02-27 16:30:00+00:00       1            10                  5
+       6     10214 2011-03-05 17:30:00+00:00       3            10                  5
+       6     10227 2011-03-13 14:30:00+00:00       3            13                  5
+       6     10232 2011-03-20 14:30:00+00:00       3            13                  5
+       6     10248 2011-04-02 13:30:00+00:00       3            13                  5
+       6     10251 2011-04-10 15:30:00+00:00       3            15                  5
+       6     10259 2011-04-17 13:30:00+00:00       0            12                  5
+... 19584 rows in total, first 30 shown
+
+====================================================================================================
+Q15. Promoted teams: first bl1 season points vs Elo before promotion
+====================================================================================================
+ season_start_year              team_name  elo_before_promotion  bl1_points
+              2011            FC Augsburg               1597.23          38
+              2011             Hertha BSC               1636.16          31
+              2012    Eintracht Frankfurt               1559.14          51
+              2012     Fortuna Düsseldorf               1595.06          30
+              2012   SpVgg Greuther Fürth               1644.57          21
+              2013             Hertha BSC               1621.16          41
+              2013 Eintracht Braunschweig               1551.80          25
+              2014             1. FC Köln               1582.78          40
+              2014        SC Paderborn 07               1550.64          31
+              2015       FC Ingolstadt 04               1539.58          40
+              2015        SV Darmstadt 98               1516.70          38
+              2016             RB Leipzig               1547.22          67
+              2016            SC Freiburg               1595.55          48
+              2017          VfB Stuttgart               1556.36          51
+              2017            Hannover 96               1531.69          39
+              2018     Fortuna Düsseldorf               1485.44          44
+              2018         1. FC Nürnberg               1525.63          19
+              2019     1. FC Union Berlin               1523.78          41
+              2019             1. FC Köln               1538.18          36
+              2019        SC Paderborn 07               1483.71          20
+              2020          VfB Stuttgart               1517.95          45
+              2020  DSC Arminia Bielefeld               1565.10          35
+              2021             VfL Bochum               1528.06          42
+              2021   SpVgg Greuther Fürth               1519.36          18
+              2022       SV Werder Bremen               1550.76          36
+              2022          FC Schalke 04               1527.84          31
+              2023  1. FC Heidenheim 1846               1546.25          42
+              2023        SV Darmstadt 98               1536.07          17
+              2024           FC St. Pauli               1571.87          32
+              2024          Holstein Kiel               1540.54          25
+... 32 rows in total, first 30 shown
+
+====================================================================================================
+Q16. Top 10 highest Elo ratings ever reached, with date
+====================================================================================================
+        team_name     elo reached_on
+FC Bayern München 1973.62 2026-04-25
+FC Bayern München 1970.77 2026-04-19
+FC Bayern München 1969.99 2026-05-16
+FC Bayern München 1968.52 2026-05-09
+FC Bayern München 1967.14 2026-04-11
+FC Bayern München 1966.72 2026-05-02
+FC Bayern München 1963.88 2026-04-04
+FC Bayern München 1962.53 2026-01-17
+FC Bayern München 1961.02 2026-03-21
+FC Bayern München 1960.94 2026-03-07
+
+====================================================================================================
+Q17. Test seasons: share of matches won by the Elo favourite
+====================================================================================================
+ test_matches  favourite_won_pct  draw_pct
+         2142               51.5      24.7
