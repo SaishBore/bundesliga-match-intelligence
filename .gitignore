@@ -1,0 +1,8 @@
+.env
+data/raw/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+api_sample_output.txt
